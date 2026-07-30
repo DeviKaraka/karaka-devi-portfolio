@@ -1,6 +1,7 @@
 "use client";
 
-import { useRef, useState, ComponentType, FormEvent } from "react";
+import { useRef, useState, FormEvent } from "react";
+import { LucideIcon } from "lucide-react";
 import { motion } from "framer-motion";
 import emailjs from "@emailjs/browser";
 import { Mail, MapPin, Phone, Send, Loader2, CheckCircle2, XCircle } from "lucide-react";
@@ -139,7 +140,7 @@ function ContactRow({
   value,
   href,
 }: {
-  icon: ComponentType<{ size?: number; className?: string }>;
+  icon: LucideIcon;
   label: string;
   value: string;
   href?: string;
