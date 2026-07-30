@@ -1,8 +1,19 @@
 "use client";
 
-import { useMemo, useState, ComponentType } from "react";
+import { useMemo, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Github, ExternalLink, Search, Layers, Target, ListChecks, Puzzle, Lightbulb, TrendingUp } from "lucide-react";
+import {
+  Github,
+  ExternalLink,
+  Search,
+  Layers,
+  Target,
+  ListChecks,
+  Puzzle,
+  Lightbulb,
+  TrendingUp,
+  LucideIcon,
+} from "lucide-react";
 import { projects } from "@/data/resumeData";
 
 export default function Projects() {
@@ -174,10 +185,10 @@ function Detail({
   label,
   text,
 }: {
-  icon: ComponentType<{ size?: number; className?: string }>;
+  icon: LucideIcon;
   label: string;
   text: string;
-}) {
+})  {
   return (
     <div className="flex gap-2">
       <Icon size={15} className="mt-0.5 shrink-0 text-accent-cyan" />
